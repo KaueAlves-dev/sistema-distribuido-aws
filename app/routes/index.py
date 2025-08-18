@@ -12,10 +12,9 @@ logger = Logger()
 def invoke_lambda_cep():
   body = app.current_event.json_body 
   logger.info(f"API Gateway - evento recebido: {body}")
-  #integration = Integration()
-  #integration.invoke_lambda("")
+  integration = Integration()
+  integration.send_message("Enviando payload pelo SQS")
 
+def sqs_handler(event): 
+  logger.info(f"SQS - evento recebido: {event}")
 
-@router.get('/test')
-def invoke_lambda_cep():
-  print('cheguei aq') 
