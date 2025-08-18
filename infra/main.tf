@@ -60,7 +60,7 @@ resource "aws_cloudwatch_log_group" "lambda_log_group" {
 
 # criando a fila sqs
 resource "aws_sqs_queue" "sqs" {
-  name                        = "sqs-lambda_organizer"
+  name                        = "sqs-lambda-organizer.fifo"
   fifo_queue                  = true
   content_based_deduplication = true
 }
