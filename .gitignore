@@ -2,7 +2,12 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+infra/terraform.tfstate.backup
+lambda_function.zip
+infra/.terraform.lock.hcl
+infra/.terraform/
+infra/terraform.tfstate
+package/
 # C extensions
 *.so
 venv/

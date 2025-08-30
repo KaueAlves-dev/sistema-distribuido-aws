@@ -11,6 +11,8 @@ class Integration():
 
 
   def send_message(self, payload):
-    response = self.client.send_message(QueueUrl=os.environ["SQS_URL"], MessageBody=payload)
+    response = self.client.send_message(
+      QueueUrl=os.environ["SQS_URL"], 
+      MessageBody=payload)
     logger.info(response)
                   
